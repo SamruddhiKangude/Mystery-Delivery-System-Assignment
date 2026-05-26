@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Generated simulation reports
+report.json
+report.csv
+report_base_case.json
+report_base_case.csv
+report_test_case_*.json
+report_test_case_*.csv
+report_summary.json
