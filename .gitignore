@@ -8,8 +8,7 @@ __pycache__/
 Thumbs.db
 
 # Generated simulation reports
-report.json
-report.csv
+# report.json and report.csv are committed as required by the submission guidelines
 report_base_case.json
 report_base_case.csv
 report_test_case_*.json
